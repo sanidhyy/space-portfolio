@@ -85,7 +85,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/three": "^0.187.0",
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.1",
     "eslint": "^10.15.0",
     "eslint-config-next": "16.4.6",
     "postcss": "^8",
